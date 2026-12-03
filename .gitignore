@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Byte-compiled / Python cache files
+__pycache__/
+*.pyc
+
+# Data files (ignore raw CSVs so large files aren't uploaded to GitHub)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Environment & System files
+.env
+.DS_Store
