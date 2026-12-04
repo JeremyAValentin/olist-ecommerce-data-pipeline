@@ -37,6 +37,11 @@ psql -d ecommerce_db -f sql/02_analytics_queries.sql
 
 *Click the image above or [view the interactive dashboard on Tableau Public](https://public.tableau.com/views/OlistE-CommerceExecutiveSalesLogisticsDashboard/Dashboard1).*
 
+### Key Takeaways
+* **Revenue Concentration:** Commercial volume is heavily concentrated in Southeastern Brazil, with São Paulo (`SP`) generating `$6M` of the `$15.7M` total gross revenue, followed by Rio de Janeiro (`RJ`) and Minas Gerais (`MG`).
+* **Freight Cost Disparities:** High-volume states benefit from economies of scale with lower average freight costs per order (e.g., `SP` at `~$14`), whereas lower-volume outer states face significantly higher logistics overhead exceeding `$40` per order.
+* **Seasonality & Demand Patterns:** Gross Merchandise Value (GMV) peaks around mid-year (May–August) before dipping into early Q4, indicating clear purchasing seasonality that requires targeted operational scaling during peak months.
+
 ## Project Structure
 ```text
 ecommerce_data_pipeline/
